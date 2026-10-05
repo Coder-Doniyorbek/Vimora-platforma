@@ -1,0 +1,2 @@
+import {NextResponse} from "next/server";import {z} from "zod";import {paymentProvider} from "@/lib/payment";
+const schema=z.object({orderId:z.string().min(1),success:z.boolean().default(true),idempotencyKey:z.string().min(8)});export async function POST(req:Request){try{const b=schema.parse(await req.json());return NextResponse.json(paymentProvider.confirm({...b,transactionId:`MOCK-${b.idempotencyKey}`}))}catch{return NextResponse.json({message:"Noto‘g‘ri payment ma’lumoti"},{status:400})}}

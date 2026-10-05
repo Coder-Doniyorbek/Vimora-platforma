@@ -1,0 +1,2708 @@
+{
+  "orders": [
+    {
+      "id": "MIV-260905-045",
+      "secureToken": "a98456b49360a63eef0a82a31e78a9c8",
+      "customerName": "Dilshod",
+      "phone": "+998938005710",
+      "telegram": "@dilshod",
+      "templateId": "tpl_minimal",
+      "templateName": "Minimal White",
+      "eventType": "Tug‘ilgan kun",
+      "groomName": "",
+      "brideName": "",
+      "celebrantName": "Dilshod",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "Zomin",
+      "venueAddress": "Zomin ",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 149000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-09-05T09:44:23.147Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-09-05T09:44:23.147Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788601496180-3a88e5aa-1589-4a1a-b392-13f56c5c538d.jpg",
+        "originalName": "photo_2026-05-28_23-48-18.jpg",
+        "mimeType": "image/jpeg",
+        "size": 146017,
+        "submittedAt": "2026-09-05T09:44:56.884Z"
+      }
+    },
+    {
+      "id": "MIV-260831-044",
+      "secureToken": "926c6e4eddf123f24ebaf8513dab03ba",
+      "customerName": "SWERTYUI",
+      "phone": "+9999999999999",
+      "telegram": "@ssssssssssssssssss",
+      "templateId": "55350bf1-a584-421c-aa38-a51ca03caad2",
+      "templateName": "Solima",
+      "eventType": "Tug‘ilgan kun",
+      "groomName": "",
+      "brideName": "",
+      "celebrantName": "ASRTY",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "1111111WWWWWWWW",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 226000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-31T16:53:55.977Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-31T16:53:55.977Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788195251692-142dc34c-81d6-4f98-8b2c-4abc1990ad4d.jpg",
+        "originalName": "photo_2026-05-28_23-48-18.jpg",
+        "mimeType": "image/jpeg",
+        "size": 146017,
+        "submittedAt": "2026-08-31T16:54:12.020Z"
+      }
+    },
+    {
+      "id": "MIV-260831-043",
+      "secureToken": "bd3b5dd7fd5ac7f486d583ba2cd8709d",
+      "customerName": "SWEFR",
+      "phone": "+00000000000000000",
+      "telegram": "@EEEEEEEEEEEEE",
+      "templateId": "55350bf1-a584-421c-aa38-a51ca03caad2",
+      "templateName": "Solima",
+      "eventType": "Tug‘ilgan kun",
+      "groomName": "",
+      "brideName": "",
+      "celebrantName": "adsd",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "111WQDEFRT",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 226000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-31T16:36:14.798Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-31T16:36:14.798Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788194185021-33dfa8d2-cef0-4566-82dc-3249f394a5e4.jpg",
+        "originalName": "photo_2026-05-28_23-48-18.jpg",
+        "mimeType": "image/jpeg",
+        "size": 146017,
+        "submittedAt": "2026-08-31T16:36:25.217Z"
+      }
+    },
+    {
+      "id": "MIV-260831-042",
+      "secureToken": "7acc84b1614a5c04f1e0d26ece7a5d28",
+      "customerName": "sdfgh",
+      "phone": "+99999999999999999",
+      "telegram": "@dsssssssssss",
+      "templateId": "55350bf1-a584-421c-aa38-a51ca03caad2",
+      "templateName": "Solima",
+      "eventType": "Tug‘ilgan kun",
+      "groomName": "",
+      "brideName": "",
+      "celebrantName": "sdaxad",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "rtyu",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 226000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-31T16:17:29.299Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-31T16:17:29.299Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788193059372-dbe3e68b-14fb-482f-a69d-7bf2fc1bb438.jpg",
+        "originalName": "photo_2026-05-28_23-48-18.jpg",
+        "mimeType": "image/jpeg",
+        "size": 146017,
+        "submittedAt": "2026-08-31T16:17:39.501Z"
+      }
+    },
+    {
+      "id": "MIV-260831-041",
+      "secureToken": "e330deee6c70569eb24c8ec938b4a489",
+      "customerName": "qwwwwwww",
+      "phone": "+999999999999",
+      "telegram": "@dfssssss",
+      "templateId": "tpl_luxury",
+      "templateName": "Luxury Gold",
+      "eventType": "Tug‘ilgan kun",
+      "groomName": "",
+      "brideName": "",
+      "celebrantName": "ads",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "qwdfg",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 189000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-31T16:12:02.629Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-31T16:12:02.629Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788192740242-00167152-a5f9-4125-9229-e49bbc7d17c2.jpg",
+        "originalName": "photo_2026-05-28_23-48-18.jpg",
+        "mimeType": "image/jpeg",
+        "size": 146017,
+        "submittedAt": "2026-08-31T16:12:20.321Z"
+      }
+    },
+    {
+      "id": "MIV-260831-040",
+      "secureToken": "d6c8860dfea5a362151c84650b0a4ddb",
+      "customerName": "sdfs",
+      "phone": "+999999999999999999",
+      "telegram": "@ffffffrfdd",
+      "templateId": "55350bf1-a584-421c-aa38-a51ca03caad2",
+      "templateName": "Solima",
+      "eventType": "To‘y",
+      "groomName": "wad",
+      "brideName": "sad",
+      "celebrantName": "",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "ewrrrrrrfsd",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 226000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-31T15:57:27.712Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-31T15:57:27.712Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788191861054-83f8270c-f13d-40eb-8ab4-02ee18fa67a2.jpg",
+        "originalName": "photo_2026-05-28_23-48-18.jpg",
+        "mimeType": "image/jpeg",
+        "size": 146017,
+        "submittedAt": "2026-08-31T15:57:41.144Z"
+      }
+    },
+    {
+      "id": "MIV-260831-039",
+      "secureToken": "13e07f2b6ed98be776ed0db4be917ce1",
+      "customerName": "qwe",
+      "phone": "+999999999999999",
+      "telegram": "@dsffffffffffff",
+      "templateId": "55350bf1-a584-421c-aa38-a51ca03caad2",
+      "templateName": "Solima",
+      "eventType": "Tug‘ilgan kun",
+      "groomName": "",
+      "brideName": "",
+      "celebrantName": "ewr",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "weq",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 226000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-31T15:42:21.210Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-31T15:42:21.210Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788190954347-556a107c-0f8c-4dc6-a9f9-7e449baae715.jpg",
+        "originalName": "photo_2026-05-28_23-48-18.jpg",
+        "mimeType": "image/jpeg",
+        "size": 146017,
+        "submittedAt": "2026-08-31T15:42:34.906Z"
+      }
+    },
+    {
+      "id": "MIV-260831-038",
+      "secureToken": "8386ece9a2c219cecc7d4e7f17e83f90",
+      "customerName": "ew",
+      "phone": "+3222222222222222222",
+      "telegram": "",
+      "templateId": "55350bf1-a584-421c-aa38-a51ca03caad2",
+      "templateName": "Solima",
+      "eventType": "To‘y",
+      "groomName": "das",
+      "brideName": "sad",
+      "celebrantName": "",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "ed",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 226000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-31T07:47:18.214Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-31T07:47:18.214Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788162448394-cee78ac3-c761-446c-bbd2-f6f3a141f7be.jpg",
+        "originalName": "photo_2026-05-28_23-48-18.jpg",
+        "mimeType": "image/jpeg",
+        "size": 146017,
+        "submittedAt": "2026-08-31T07:47:28.764Z"
+      }
+    },
+    {
+      "id": "MIV-260831-037",
+      "secureToken": "aadfef0543640f695449e7dd2934cb34",
+      "customerName": "dghdfghd",
+      "phone": "+000000000000000000000000",
+      "telegram": "@sadtfygisi",
+      "templateId": "55350bf1-a584-421c-aa38-a51ca03caad2",
+      "templateName": "Solima",
+      "eventType": "Tug‘ilgan kun",
+      "groomName": "",
+      "brideName": "",
+      "celebrantName": "ddsad",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "afds",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 226000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-31T07:40:01.012Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-31T07:40:01.012Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788162014187-8e85b211-5988-4ca3-adba-97084f19e37f.jpg",
+        "originalName": "photo_2026-05-28_23-48-18.jpg",
+        "mimeType": "image/jpeg",
+        "size": 146017,
+        "submittedAt": "2026-08-31T07:40:14.521Z"
+      }
+    },
+    {
+      "id": "MIV-260831-036",
+      "secureToken": "2a3be2cfde19b3e0858b386a2ab9cbb2",
+      "customerName": "asdd",
+      "phone": "99999999999999999999",
+      "telegram": "@ssssssss",
+      "templateId": "55350bf1-a584-421c-aa38-a51ca03caad2",
+      "templateName": "Solima",
+      "eventType": "To‘y",
+      "groomName": "saaaaa",
+      "brideName": "asa",
+      "celebrantName": "",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:01",
+      "venueName": "dssss",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 226000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-30T19:03:58.847Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T19:03:58.847Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788116652134-13d00f62-3b13-47d5-a5b8-d601f4cf81d9.jpg",
+        "originalName": "photo_2026-05-28_23-48-18.jpg",
+        "mimeType": "image/jpeg",
+        "size": 146017,
+        "submittedAt": "2026-08-30T19:04:12.253Z"
+      }
+    },
+    {
+      "id": "MIV-260830-035",
+      "secureToken": "906f1a6b15d6b27321f31e6aa5f97e70",
+      "customerName": "wq",
+      "phone": "00000000000000000000000",
+      "telegram": "@eeeeeeeeeeeeeeeee",
+      "templateId": "55350bf1-a584-421c-aa38-a51ca03caad2",
+      "templateName": "Solima",
+      "eventType": "Nikoh",
+      "groomName": "w",
+      "brideName": "w",
+      "celebrantName": "",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "wq",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 226000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-30T18:58:47.452Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T18:58:47.452Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788116342528-52979086-39b4-4a29-8ed0-4aa0fdb43e93.jpg",
+        "originalName": "photo_2026-05-28_23-48-18.jpg",
+        "mimeType": "image/jpeg",
+        "size": 146017,
+        "submittedAt": "2026-08-30T18:59:02.601Z"
+      }
+    },
+    {
+      "id": "MIV-260830-034",
+      "secureToken": "ae95d702f715e4cffef7b2a108eb2bb3",
+      "customerName": "ads",
+      "phone": "999995555555555555",
+      "telegram": "@ddd",
+      "templateId": "55350bf1-a584-421c-aa38-a51ca03caad2",
+      "templateName": "Solima",
+      "eventType": "Korporativ",
+      "groomName": "sdsa",
+      "brideName": "sad",
+      "celebrantName": "",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "sad",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 226000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-30T18:55:15.541Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T18:55:15.541Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788116262107-feb96ffe-d403-4f7d-a06f-f39cf7ff30ad.jpg",
+        "originalName": "photo_2026-08-30_18-04-07.jpg",
+        "mimeType": "image/jpeg",
+        "size": 71156,
+        "submittedAt": "2026-08-30T18:57:42.417Z"
+      }
+    },
+    {
+      "id": "MIV-260830-033",
+      "secureToken": "9ff2dcd84610bb14f029e49aeeb71103",
+      "customerName": "ads",
+      "phone": "+99999999999999999",
+      "telegram": "",
+      "templateId": "55350bf1-a584-421c-aa38-a51ca03caad2",
+      "templateName": "Solima",
+      "eventType": "To‘y",
+      "groomName": "sa",
+      "brideName": "aaaa",
+      "celebrantName": "",
+      "eventDate": "222222-02-22",
+      "eventTime": "22:22",
+      "venueName": "asd",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 226000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-30T18:45:11.448Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T18:45:11.448Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788115522687-2315d313-d449-496b-b007-02437a620f51.jpg",
+        "originalName": "photo_2026-08-30_18-04-07.jpg",
+        "mimeType": "image/jpeg",
+        "size": 71156,
+        "submittedAt": "2026-08-30T18:45:23.205Z"
+      }
+    },
+    {
+      "id": "MIV-260830-032",
+      "secureToken": "389449cfc27aa2a9499dc2e9e9ac1c25",
+      "customerName": "ads",
+      "phone": "+444444444444",
+      "telegram": "@fad",
+      "templateId": "tpl_luxury",
+      "templateName": "Luxury Gold",
+      "eventType": "Nikoh",
+      "groomName": "ads",
+      "brideName": "das",
+      "celebrantName": "",
+      "eventDate": "222222-02-22",
+      "eventTime": "22:22",
+      "venueName": "ewww",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 189000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-30T18:27:05.826Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T18:27:05.826Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788114440282-aa31008f-f90b-4cf8-8bd1-8d17c4239656.jpg",
+        "originalName": "photo_2026-08-30_17-55-17.jpg",
+        "mimeType": "image/jpeg",
+        "size": 134342,
+        "submittedAt": "2026-08-30T18:27:20.352Z"
+      }
+    },
+    {
+      "id": "MIV-260830-031",
+      "secureToken": "01f12e6b56b15bc1994beb1cc647821e",
+      "customerName": "dsaaaaaaaaaa",
+      "phone": "+9938005710",
+      "telegram": "@sdaaaaaaaaaaa",
+      "templateId": "tpl_luxury",
+      "templateName": "Luxury Gold",
+      "eventType": "Tug‘ilgan kun",
+      "groomName": "",
+      "brideName": "",
+      "celebrantName": "daaaaaaaa",
+      "eventDate": "222222-02-22",
+      "eventTime": "22:22",
+      "venueName": "sdaaaaaaaa",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 189000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-30T18:22:33.995Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T18:22:33.995Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788114165291-96df6e32-5eae-4be7-818d-37399043b6aa.jpg",
+        "originalName": "photo_2026-08-30_18-04-07.jpg",
+        "mimeType": "image/jpeg",
+        "size": 71156,
+        "submittedAt": "2026-08-30T18:22:45.352Z"
+      }
+    },
+    {
+      "id": "MIV-260830-030",
+      "secureToken": "52fc2990aa49532f1169ca89e3085b85",
+      "customerName": "sadd",
+      "phone": "+9999900000000",
+      "telegram": "@stacgvh",
+      "templateId": "tpl_luxury",
+      "templateName": "Luxury Gold",
+      "eventType": "Tug‘ilgan kun",
+      "groomName": "",
+      "brideName": "",
+      "celebrantName": "saddddd",
+      "eventDate": "11111-11-11",
+      "eventTime": "11:11",
+      "venueName": "fsdh",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 189000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-30T18:16:20.894Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T18:16:20.894Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788113803067-7f7af99f-a48f-4273-934d-ddc840c747e0.jpg",
+        "originalName": "photo_2026-08-30_18-04-07.jpg",
+        "mimeType": "image/jpeg",
+        "size": 71156,
+        "submittedAt": "2026-08-30T18:16:43.149Z"
+      }
+    },
+    {
+      "id": "MIV-260830-029",
+      "secureToken": "a8caa82240158f8d423290008fcfbd4a",
+      "customerName": "sadsads",
+      "phone": "+99829999999999999",
+      "telegram": "@fgdvbhdf",
+      "templateId": "tpl_luxury",
+      "templateName": "Luxury Gold",
+      "eventType": "Tug‘ilgan kun",
+      "groomName": "",
+      "brideName": "",
+      "celebrantName": "sdaf",
+      "eventDate": "111111-11-21",
+      "eventTime": "21:11",
+      "venueName": "dali",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 189000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-30T18:13:06.577Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T18:13:06.577Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788113598425-cb746731-b0e3-4376-8ac8-b6a36a88aafd.jpg",
+        "originalName": "photo_2026-08-30_17-55-17.jpg",
+        "mimeType": "image/jpeg",
+        "size": 134342,
+        "submittedAt": "2026-08-30T18:13:18.488Z"
+      }
+    },
+    {
+      "id": "MIV-260830-028",
+      "secureToken": "752ed99124bb3beb0864dbaff09a2546",
+      "customerName": "sALI",
+      "phone": "+99999999999",
+      "telegram": "@DYUASGDOUDV",
+      "templateId": "tpl_luxury",
+      "templateName": "Luxury Gold",
+      "eventType": "Tug‘ilgan kun",
+      "groomName": "",
+      "brideName": "",
+      "celebrantName": "AS",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "ZAMIN",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 189000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-30T18:10:13.763Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T18:10:13.763Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788113433324-877250cb-b509-4ccb-95b6-c4a0da9f4494.jpg",
+        "originalName": "photo_2026-08-30_18-04-07.jpg",
+        "mimeType": "image/jpeg",
+        "size": 71156,
+        "submittedAt": "2026-08-30T18:10:33.412Z"
+      }
+    },
+    {
+      "id": "MIV-260830-027",
+      "secureToken": "f96ee378aa0dbabf627db4303ae878b3",
+      "customerName": "asdf",
+      "phone": "+999999999999",
+      "telegram": "@dsaf",
+      "templateId": "55350bf1-a584-421c-aa38-a51ca03caad2",
+      "templateName": "Solima",
+      "eventType": "Tug‘ilgan kun",
+      "groomName": "",
+      "brideName": "",
+      "celebrantName": "wq",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "sansjobj",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 226000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-30T18:03:40.547Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T18:03:40.547Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788113055227-c6adb702-f4c1-44db-a26c-1e777bc9657d.jpg",
+        "originalName": "photo_2026-08-30_17-55-17.jpg",
+        "mimeType": "image/jpeg",
+        "size": 134342,
+        "submittedAt": "2026-08-30T18:04:15.297Z"
+      }
+    },
+    {
+      "id": "MIV-260830-026",
+      "secureToken": "27d049855cc8cc1c37962ffc9f3a11d8",
+      "customerName": "Dilshod",
+      "phone": "+999999999999",
+      "telegram": "@efsdg",
+      "templateId": "55350bf1-a584-421c-aa38-a51ca03caad2",
+      "templateName": "Solima",
+      "eventType": "Tug‘ilgan kun",
+      "groomName": "",
+      "brideName": "",
+      "celebrantName": "wef",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "Sali",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 226000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-30T18:00:02.528Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T18:00:02.528Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788112824262-5354a1e5-edea-4c87-b426-28cd61a90ea8.jpg",
+        "originalName": "photo_2026-08-30_18-04-07.jpg",
+        "mimeType": "image/jpeg",
+        "size": 71156,
+        "submittedAt": "2026-08-30T18:00:24.979Z"
+      }
+    },
+    {
+      "id": "MIV-260830-025",
+      "secureToken": "42bfa4404b4aa58335fab204377584ac",
+      "customerName": "dilshod",
+      "phone": "+998938005710",
+      "telegram": "@gmail.com",
+      "templateId": "55350bf1-a584-421c-aa38-a51ca03caad2",
+      "templateName": "Solima",
+      "eventType": "Tug‘ilgan kun",
+      "groomName": "",
+      "brideName": "",
+      "celebrantName": "aer",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "zamin",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 226000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-30T17:46:55.698Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T17:46:55.698Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788112058730-fe6dfcf3-856a-4402-9e42-85fe80e04512.jpg",
+        "originalName": "photo_2026-08-30_18-04-07.jpg",
+        "mimeType": "image/jpeg",
+        "size": 71156,
+        "submittedAt": "2026-08-30T17:47:39.311Z"
+      }
+    },
+    {
+      "id": "MIV-260830-024",
+      "secureToken": "ccb202eb2f0a094f4ee4213af9e3cc08",
+      "customerName": "Sal",
+      "phone": "+999999999999",
+      "telegram": "@sdgfdf",
+      "templateId": "tpl_luxury",
+      "templateName": "Luxury Gold",
+      "eventType": "Tug‘ilgan kun",
+      "groomName": "",
+      "brideName": "",
+      "celebrantName": "asadf",
+      "eventDate": "0111-11-11",
+      "eventTime": "11:11",
+      "venueName": "ewr2we",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "asdf",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 189000,
+      "status": "PAYMENT_PENDING",
+      "paymentStatus": "PAYMENT_REVIEW",
+      "createdAt": "2026-08-30T17:28:55.484Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T17:28:55.484Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788110954866-5ac35b38-6b40-4e27-b9dd-06709ba68b11.jpg",
+        "originalName": "photo_2026-08-30_18-04-07.jpg",
+        "mimeType": "image/jpeg",
+        "size": 71156,
+        "submittedAt": "2026-08-30T17:29:15.016Z"
+      }
+    },
+    {
+      "id": "MIV-260830-023",
+      "secureToken": "a97716c741f0be7890ac7d3b39f75b4b",
+      "customerName": "Dilshod",
+      "phone": "+998938005710",
+      "telegram": "@ddasdf",
+      "templateId": "tpl_luxury",
+      "templateName": "Luxury Gold",
+      "eventType": "To‘y",
+      "groomName": "were",
+      "brideName": "qwer",
+      "celebrantName": "",
+      "eventDate": "2222-02-12",
+      "eventTime": "22:22",
+      "venueName": "Zam",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 189000,
+      "status": "IN_REVIEW",
+      "paymentStatus": "PAID",
+      "createdAt": "2026-08-30T17:20:02.589Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T17:20:02.589Z"
+        },
+        {
+          "status": "IN_REVIEW",
+          "note": "Vimora Admin tomonidan yangilandi",
+          "createdAt": "2026-08-30T17:27:55.647Z"
+        },
+        {
+          "status": "IN_REVIEW",
+          "note": "Vimora Admin tomonidan yangilandi",
+          "createdAt": "2026-08-30T17:28:02.171Z"
+        }
+      ],
+      "receipt": {
+        "url": "/uploads/receipts/receipt-1788110558108-a9064f46-9f0d-416d-a074-808753b4dc46.jpg",
+        "originalName": "photo_2026-08-30_18-04-07.jpg",
+        "mimeType": "image/jpeg",
+        "size": 71156,
+        "submittedAt": "2026-08-30T17:22:38.180Z"
+      }
+    },
+    {
+      "id": "MIV-260830-022",
+      "secureToken": "490388503dbc02029fb4d5916d995e94",
+      "customerName": "Sali",
+      "phone": "99999999999999999",
+      "telegram": "@gmail",
+      "templateId": "55350bf1-a584-421c-aa38-a51ca03caad2",
+      "templateName": "Solima",
+      "eventType": "To‘y",
+      "groomName": "a",
+      "brideName": "a",
+      "celebrantName": "",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "Zamin",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 226000,
+      "status": "PENDING",
+      "paymentStatus": "PENDING",
+      "createdAt": "2026-08-30T17:01:07.392Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T17:01:07.392Z"
+        }
+      ]
+    },
+    {
+      "id": "MIV-260830-021",
+      "secureToken": "ca1b5c07ffbdc0cb29e2a74f0c892c38",
+      "customerName": "Zoxit",
+      "phone": "+998938005710",
+      "telegram": "@dali",
+      "templateId": "55350bf1-a584-421c-aa38-a51ca03caad2",
+      "templateName": "Solima",
+      "eventType": "To‘y",
+      "groomName": "a",
+      "brideName": "a",
+      "celebrantName": "",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "Za",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 226000,
+      "status": "PENDING",
+      "paymentStatus": "PENDING",
+      "createdAt": "2026-08-30T16:54:35.505Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T16:54:35.505Z"
+        }
+      ]
+    },
+    {
+      "id": "MIV-260830-020",
+      "secureToken": "cfab30d30ee558f18fda0b7bb99d1ff4",
+      "customerName": "Sali",
+      "phone": "9999999999999",
+      "telegram": "@salim",
+      "templateId": "tpl_royal",
+      "templateName": "Royal Wedding",
+      "eventType": "To‘y",
+      "groomName": "Dilshod ",
+      "brideName": "Salima",
+      "celebrantName": "",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "Zomin",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "sdfzg",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 229000,
+      "status": "PENDING",
+      "paymentStatus": "PENDING",
+      "createdAt": "2026-08-30T16:08:48.311Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T16:08:48.311Z"
+        }
+      ]
+    },
+    {
+      "id": "MIV-260830-019",
+      "secureToken": "55aa0102b7d59e32501ee19e93aa29ac",
+      "customerName": "Dilshod",
+      "phone": "99999999999",
+      "telegram": "@said",
+      "templateId": "tpl_royal",
+      "templateName": "Royal Wedding",
+      "eventType": "To‘y",
+      "groomName": "aswdefr",
+      "brideName": "wdefrgty",
+      "celebrantName": "",
+      "eventDate": "0011-11-11",
+      "eventTime": "11:11",
+      "venueName": "wer",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 229000,
+      "status": "PENDING",
+      "paymentStatus": "PENDING",
+      "createdAt": "2026-08-30T14:56:12.152Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T14:56:12.152Z"
+        }
+      ]
+    },
+    {
+      "id": "MIV-260830-018",
+      "secureToken": "26e48439ab18e8b73d23af454bb2d58a",
+      "customerName": "Dilshod",
+      "phone": "+998938005710",
+      "telegram": "@zomin",
+      "templateId": "tpl_royal",
+      "templateName": "Royal Wedding",
+      "eventType": "To‘y",
+      "groomName": "as",
+      "brideName": "qwe",
+      "celebrantName": "",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "Zomin",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 229000,
+      "status": "PENDING",
+      "paymentStatus": "PENDING",
+      "createdAt": "2026-08-30T14:12:21.362Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T14:12:21.362Z"
+        }
+      ]
+    },
+    {
+      "id": "MIV-260830-017",
+      "secureToken": "1625c59cb14552961915d180ef5c4ad3",
+      "customerName": "Salim",
+      "phone": "234534565432",
+      "telegram": "@234",
+      "templateId": "tpl_royal",
+      "templateName": "Royal Wedding",
+      "eventType": "To‘y",
+      "groomName": "Beektemur",
+      "brideName": "Feruza",
+      "celebrantName": "",
+      "eventDate": "1111-11-11",
+      "eventTime": "22:22",
+      "venueName": "Zomin",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 229000,
+      "status": "PENDING",
+      "paymentStatus": "PENDING",
+      "createdAt": "2026-08-30T13:28:09.468Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-30T13:28:09.468Z"
+        }
+      ]
+    },
+    {
+      "id": "MIV-260829-016",
+      "secureToken": "cff7250313b1626b59174118ea3258b4",
+      "customerName": "werthj",
+      "phone": "999999999999",
+      "telegram": "",
+      "templateId": "tpl_royal",
+      "templateName": "Royal Wedding",
+      "eventType": "To‘y",
+      "groomName": "r4rr",
+      "brideName": "rerr",
+      "celebrantName": "",
+      "eventDate": "2222-02-22",
+      "eventTime": "22:22",
+      "venueName": "ewe",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 229000,
+      "status": "PENDING",
+      "paymentStatus": "PENDING",
+      "createdAt": "2026-08-29T17:09:09.420Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-29T17:09:09.420Z"
+        }
+      ]
+    },
+    {
+      "id": "MIV-260829-015",
+      "secureToken": "ac851f9a683b0b89d8283dc3d19822f6",
+      "customerName": "werthj",
+      "phone": "999999999999",
+      "telegram": "",
+      "templateId": "tpl_royal",
+      "templateName": "Royal Wedding",
+      "eventType": "To‘y",
+      "groomName": "r4rr",
+      "brideName": "rerr",
+      "celebrantName": "",
+      "eventDate": "2222-02-22",
+      "eventTime": "22:22",
+      "venueName": "ewe",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 229000,
+      "status": "PENDING",
+      "paymentStatus": "PENDING",
+      "createdAt": "2026-08-29T17:09:09.252Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-29T17:09:09.252Z"
+        }
+      ]
+    },
+    {
+      "id": "MIV-260829-014",
+      "secureToken": "581a50fe835a1f76c9762940778377e4",
+      "customerName": "Dilshod Anvarov",
+      "phone": "+998938005710",
+      "telegram": "@dami",
+      "templateId": "tpl_royal",
+      "templateName": "Royal Wedding",
+      "eventType": "To‘y",
+      "groomName": "Salim",
+      "brideName": "Sevara",
+      "celebrantName": "",
+      "eventDate": "2000-01-25",
+      "eventTime": "11:11",
+      "venueName": "Marhabo",
+      "venueAddress": "",
+      "mapUrl": "",
+      "message": "",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 229000,
+      "status": "PENDING",
+      "paymentStatus": "PENDING",
+      "createdAt": "2026-08-29T16:57:08.690Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-29T16:57:08.690Z"
+        }
+      ]
+    },
+    {
+      "id": "MIV-260829-013",
+      "secureToken": "2c77819a0cea0390e77b3a9c8c7a1008f7a3a324711cbdb5",
+      "customerName": "wertwee",
+      "phone": "999999999999",
+      "templateId": "tpl_luxury",
+      "templateName": "Luxury Gold",
+      "eventType": "To‘y",
+      "eventDate": "111111-11-11",
+      "eventTime": "11:11",
+      "venueName": "1111111",
+      "venueAddress": "",
+      "settings": {
+        "gallery": true,
+        "music": true,
+        "rsvp": true,
+        "map": true,
+        "countdown": true
+      },
+      "price": 189000,
+      "status": "PAID",
+      "paymentStatus": "PAID",
+      "draftStep": 4,
+      "templateVersion": 3,
+      "createdAt": "2026-08-29T16:47:43.300Z",
+      "updatedAt": "2026-08-29T16:48:15.356Z",
+      "timeline": [
+        {
+          "status": "PAYMENT_PENDING",
+          "note": "Checkout yaratildi",
+          "createdAt": "2026-08-29T16:47:43.300Z"
+        },
+        {
+          "status": "PAID",
+          "note": "To‘lov backend orqali tasdiqlandi",
+          "createdAt": "2026-08-29T16:47:47.006Z"
+        }
+      ],
+      "token": "2c77819a0cea0390e77b3a9c8c7a1008f7a3a324711cbdb5",
+      "groomName": "wereweeee",
+      "brideName": "ewrty",
+      "mapUrl": "",
+      "message": ""
+    },
+    {
+      "id": "MIV-260829-012",
+      "secureToken": "3947b967ac9886af07b830af848ec80058974062e90ff596",
+      "customerName": "Doniyorbek",
+      "phone": "938005710",
+      "templateId": "tpl_luxury",
+      "templateName": "Luxury Gold",
+      "eventType": "To‘y",
+      "eventDate": "2222-02-22",
+      "eventTime": "22:22",
+      "venueName": "Zomin",
+      "venueAddress": "",
+      "settings": {
+        "gallery": true,
+        "music": true,
+        "rsvp": true,
+        "map": true,
+        "countdown": true
+      },
+      "price": 189000,
+      "status": "COMPLETED",
+      "paymentStatus": "PAID",
+      "draftStep": 5,
+      "templateVersion": 3,
+      "createdAt": "2026-08-29T16:44:57.456Z",
+      "updatedAt": "2026-08-29T16:45:38.217Z",
+      "timeline": [
+        {
+          "status": "PAYMENT_PENDING",
+          "note": "Checkout yaratildi",
+          "createdAt": "2026-08-29T16:44:57.456Z"
+        },
+        {
+          "status": "PAID",
+          "note": "To‘lov backend orqali tasdiqlandi",
+          "createdAt": "2026-08-29T16:45:01.127Z"
+        },
+        {
+          "status": "COMPLETED",
+          "note": "Taklifnoma avtomatik yaratildi",
+          "createdAt": "2026-08-29T16:45:38.217Z"
+        }
+      ],
+      "token": "3947b967ac9886af07b830af848ec80058974062e90ff596",
+      "groomName": "werftyerr",
+      "brideName": "ertyu",
+      "mapUrl": "",
+      "message": "",
+      "invitationSlug": "werftyerr-ertyu",
+      "confirmedAt": "2026-08-29T16:45:38.217Z"
+    },
+    {
+      "id": "MIV-260829-011",
+      "secureToken": "e6208e94585c24a2400e373b2807623dfe52001a652f6ff7",
+      "customerName": "Doniyorbek",
+      "phone": "938005710",
+      "templateId": "tpl_luxury",
+      "templateName": "Luxury Gold",
+      "eventType": "To‘y",
+      "eventDate": "2222-02-12",
+      "eventTime": "22:22",
+      "venueName": "22Zomin",
+      "venueAddress": "sss",
+      "settings": {
+        "gallery": true,
+        "music": true,
+        "rsvp": true,
+        "map": true,
+        "countdown": true
+      },
+      "price": 189000,
+      "status": "COMPLETED",
+      "paymentStatus": "PAID",
+      "draftStep": 5,
+      "templateVersion": 3,
+      "createdAt": "2026-08-29T12:14:33.305Z",
+      "updatedAt": "2026-08-29T12:15:07.196Z",
+      "timeline": [
+        {
+          "status": "PAYMENT_PENDING",
+          "note": "Checkout yaratildi",
+          "createdAt": "2026-08-29T12:14:33.305Z"
+        },
+        {
+          "status": "PAID",
+          "note": "To‘lov backend orqali tasdiqlandi",
+          "createdAt": "2026-08-29T12:14:36.473Z"
+        },
+        {
+          "status": "COMPLETED",
+          "note": "Taklifnoma avtomatik yaratildi",
+          "createdAt": "2026-08-29T12:15:07.196Z"
+        }
+      ],
+      "token": "e6208e94585c24a2400e373b2807623dfe52001a652f6ff7",
+      "groomName": "wer",
+      "brideName": "fghj",
+      "mapUrl": "",
+      "message": "ssa",
+      "invitationSlug": "wer-fghj",
+      "confirmedAt": "2026-08-29T12:15:07.196Z"
+    },
+    {
+      "id": "MIV-260826-010",
+      "secureToken": "bfca3011194bc0e7a9330433230ea53ee0208c2e68f44d4c",
+      "customerName": "Dilshod",
+      "phone": "+998938005710",
+      "templateId": "tpl_luxury",
+      "templateName": "Luxury Gold",
+      "eventType": "To‘y",
+      "eventDate": "2026-03-12",
+      "eventTime": "17:56",
+      "venueName": "Zomin tumani",
+      "venueAddress": "Zomin tumani Marxabo toyxonasi",
+      "settings": {
+        "gallery": true,
+        "music": true,
+        "rsvp": true,
+        "map": true,
+        "countdown": true
+      },
+      "price": 189000,
+      "status": "PAID",
+      "paymentStatus": "PAID",
+      "draftStep": 4,
+      "templateVersion": 3,
+      "createdAt": "2026-08-26T11:11:54.728Z",
+      "updatedAt": "2026-08-26T11:13:07.057Z",
+      "timeline": [
+        {
+          "status": "PAYMENT_PENDING",
+          "note": "Checkout yaratildi",
+          "createdAt": "2026-08-26T11:11:54.728Z"
+        },
+        {
+          "status": "PAID",
+          "note": "To‘lov backend orqali tasdiqlandi",
+          "createdAt": "2026-08-26T11:11:59.484Z"
+        }
+      ],
+      "token": "bfca3011194bc0e7a9330433230ea53ee0208c2e68f44d4c",
+      "groomName": "Dilshod",
+      "brideName": "Salima",
+      "mapUrl": "",
+      "message": "Salom sizlarni kutib qolamiz"
+    },
+    {
+      "id": "MIV-260824-009",
+      "secureToken": "33d2152aa39d502f950f635012d9d39bb2c49283c0176f1e",
+      "customerName": "Dilshod ",
+      "phone": "+23456789",
+      "templateId": "tpl_islamic",
+      "templateName": "Islamic Elegance",
+      "eventType": "To‘y",
+      "eventDate": "",
+      "eventTime": "",
+      "venueName": "",
+      "venueAddress": "",
+      "settings": {
+        "gallery": true,
+        "music": true,
+        "rsvp": true,
+        "map": true,
+        "countdown": true
+      },
+      "price": 169000,
+      "status": "PAID",
+      "paymentStatus": "PAID",
+      "draftStep": 2,
+      "templateVersion": 1,
+      "createdAt": "2026-08-24T09:42:47.714Z",
+      "updatedAt": "2026-08-24T09:42:50.399Z",
+      "timeline": [
+        {
+          "status": "PAYMENT_PENDING",
+          "note": "Checkout yaratildi",
+          "createdAt": "2026-08-24T09:42:47.714Z"
+        },
+        {
+          "status": "PAID",
+          "note": "To‘lov backend orqali tasdiqlandi",
+          "createdAt": "2026-08-24T09:42:50.399Z"
+        }
+      ]
+    },
+    {
+      "id": "MIV-260820-008",
+      "secureToken": "584a7584e0f356b883e808138a60c1de7e7c0426a7fdaac5",
+      "customerName": "Salim ",
+      "phone": "+998938005710",
+      "templateId": "tpl_luxury",
+      "templateName": "Luxury Gold",
+      "eventType": "To‘y",
+      "eventDate": "2026-02-12",
+      "eventTime": "14:15",
+      "venueName": "Zomin tumani",
+      "venueAddress": "Salom",
+      "settings": {
+        "gallery": true,
+        "music": true,
+        "rsvp": true,
+        "map": true,
+        "countdown": true
+      },
+      "price": 189000,
+      "status": "COMPLETED",
+      "paymentStatus": "PAID",
+      "draftStep": 5,
+      "templateVersion": 3,
+      "createdAt": "2026-08-20T12:59:35.994Z",
+      "updatedAt": "2026-08-20T13:01:36.742Z",
+      "timeline": [
+        {
+          "status": "PAYMENT_PENDING",
+          "note": "Checkout yaratildi",
+          "createdAt": "2026-08-20T12:59:35.994Z"
+        },
+        {
+          "status": "PAID",
+          "note": "To‘lov backend orqali tasdiqlandi",
+          "createdAt": "2026-08-20T12:59:39.007Z"
+        },
+        {
+          "status": "COMPLETED",
+          "note": "Taklifnoma avtomatik yaratildi",
+          "createdAt": "2026-08-20T13:01:36.742Z"
+        }
+      ],
+      "token": "584a7584e0f356b883e808138a60c1de7e7c0426a7fdaac5",
+      "groomName": "Salim",
+      "brideName": "Dilshoda",
+      "mapUrl": "Sa",
+      "message": "sa",
+      "invitationSlug": "salim-dilshoda",
+      "confirmedAt": "2026-08-20T13:01:36.742Z"
+    },
+    {
+      "id": "MIV-260820-007",
+      "secureToken": "4e22b6b36670997059446625cbce3400b9c6d6f994518f94",
+      "customerName": "Salom",
+      "phone": "+998938005710",
+      "templateId": "tpl_luxury",
+      "templateName": "Luxury Gold",
+      "eventType": "To‘y",
+      "eventDate": "",
+      "eventTime": "",
+      "venueName": "",
+      "venueAddress": "",
+      "settings": {
+        "gallery": true,
+        "music": true,
+        "rsvp": true,
+        "map": true,
+        "countdown": true
+      },
+      "price": 189000,
+      "status": "PAID",
+      "paymentStatus": "PAID",
+      "draftStep": 2,
+      "templateVersion": 3,
+      "createdAt": "2026-08-20T11:25:54.489Z",
+      "updatedAt": "2026-08-20T11:26:01.174Z",
+      "timeline": [
+        {
+          "status": "PAYMENT_PENDING",
+          "note": "Checkout yaratildi",
+          "createdAt": "2026-08-20T11:25:54.489Z"
+        },
+        {
+          "status": "PAID",
+          "note": "To‘lov backend orqali tasdiqlandi",
+          "createdAt": "2026-08-20T11:25:59.790Z"
+        },
+        {
+          "status": "PAID",
+          "note": "To‘lov backend orqali tasdiqlandi",
+          "createdAt": "2026-08-20T11:26:01.174Z"
+        }
+      ]
+    },
+    {
+      "id": "MIV-260820-006",
+      "secureToken": "a37511f0bbd9219bdf3302d0ecff64cf",
+      "customerName": "Aliyev Vali ",
+      "phone": "+9989900000000",
+      "telegram": "@doniyorbek",
+      "templateId": "tpl_luxury",
+      "templateName": "Luxury Gold",
+      "eventType": "To‘y",
+      "groomName": "Salim",
+      "brideName": "Salima",
+      "celebrantName": "",
+      "eventDate": "2026-02-12",
+      "eventTime": "12:00",
+      "venueName": "Marxabo",
+      "venueAddress": "Zomin tumani Marxabo to'yxonasi",
+      "mapUrl": "https://maps.app.goo.gl/yX6t7WFDgpNktr1W7",
+      "message": "ssddfg",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 189000,
+      "status": "READY",
+      "paymentStatus": "PAID",
+      "createdAt": "2026-08-20T09:44:59.622Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-20T09:44:59.622Z"
+        },
+        {
+          "status": "READY",
+          "note": "Vimora Admin tomonidan yangilandi",
+          "createdAt": "2026-08-20T09:46:04.326Z"
+        }
+      ],
+      "invitationSlug": "salim-salima"
+    },
+    {
+      "id": "MIV-260813-005",
+      "secureToken": "4e8f3c1be1a88b5686a7951ace54b372",
+      "customerName": "Said",
+      "phone": "+998999999999",
+      "telegram": "@qodirali",
+      "templateId": "tpl_luxury",
+      "templateName": "Luxury Gold",
+      "eventType": "To‘y",
+      "groomName": "Dilshod",
+      "brideName": "Dilshoda",
+      "celebrantName": "",
+      "eventDate": "2026-03-12",
+      "eventTime": "12:00",
+      "venueName": "Nayman",
+      "venueAddress": "Zomin",
+      "mapUrl": "",
+      "message": "Salom hammaga",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 189000,
+      "status": "READY",
+      "paymentStatus": "PAID",
+      "createdAt": "2026-08-13T08:07:28.375Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-13T08:07:28.375Z"
+        },
+        {
+          "status": "IN_REVIEW",
+          "note": "Vimora Admin tomonidan yangilandi",
+          "createdAt": "2026-08-15T19:11:21.480Z"
+        },
+        {
+          "status": "IN_REVIEW",
+          "note": "Vimora Admin tomonidan yangilandi",
+          "createdAt": "2026-08-15T19:11:23.474Z"
+        },
+        {
+          "status": "IN_REVIEW",
+          "note": "Vimora Admin tomonidan yangilandi",
+          "createdAt": "2026-08-15T19:11:34.764Z"
+        },
+        {
+          "status": "READY",
+          "note": "Vimora Admin tomonidan yangilandi",
+          "createdAt": "2026-08-15T19:11:35.747Z"
+        },
+        {
+          "status": "READY",
+          "note": "Vimora Admin tomonidan yangilandi",
+          "createdAt": "2026-08-15T19:11:38.956Z"
+        }
+      ],
+      "invitationSlug": "dilshod-dilshoda"
+    },
+    {
+      "id": "MIV-260812-004",
+      "secureToken": "c7103abf0b50a90a312bc338f02ceddb",
+      "customerName": "Ali valiyev",
+      "phone": "+998938005710",
+      "telegram": "@gdfg",
+      "templateId": "tpl_royal",
+      "templateName": "Royal Wedding",
+      "eventType": "Yubiley",
+      "groomName": "Ali",
+      "brideName": "Vali",
+      "celebrantName": "",
+      "eventDate": "2010-12-02",
+      "eventTime": "12:12",
+      "venueName": "Marxabo",
+      "venueAddress": "Zomin tumani marhabo ",
+      "mapUrl": "",
+      "message": "sad",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "guestMessage": true,
+        "music": true
+      },
+      "price": 229000,
+      "status": "READY",
+      "paymentStatus": "PAID",
+      "createdAt": "2026-08-12T10:06:37.122Z",
+      "timeline": [
+        {
+          "status": "PENDING",
+          "note": "Buyurtma yaratildi",
+          "createdAt": "2026-08-12T10:06:37.122Z"
+        },
+        {
+          "status": "READY",
+          "note": "Vimora Admin tomonidan yangilandi",
+          "createdAt": "2026-08-15T19:13:34.625Z"
+        }
+      ],
+      "invitationSlug": "ali-vali"
+    },
+    {
+      "id": "MIV-260811-001",
+      "secureToken": "demo-sherzod",
+      "customerName": "Sherzod Karimov",
+      "phone": "+998 90 123 45 67",
+      "telegram": "@sherzod",
+      "templateId": "tpl_luxury",
+      "templateName": "Luxury Gold",
+      "eventType": "To‘y",
+      "groomName": "Sherzod",
+      "brideName": "Madina",
+      "eventDate": "2026-09-25",
+      "eventTime": "18:00",
+      "venueName": "Versal to‘yxonasi",
+      "venueAddress": "Toshkent shahri, Yunusobod tumani",
+      "mapUrl": "https://maps.google.com",
+      "message": "Sizni aziz farzandlarimizning nikoh oqshomiga taklif qilamiz.",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "music": true,
+        "guestMessage": true
+      },
+      "price": 189000,
+      "status": "READY",
+      "paymentStatus": "PAID",
+      "invitationSlug": "sherzod-madina",
+      "createdAt": "2026-08-11T09:30:00.000Z"
+    },
+    {
+      "id": "MIV-260810-002",
+      "secureToken": "demo-aziza",
+      "customerName": "Aziza Sobirova",
+      "phone": "+998 93 555 22 11",
+      "templateId": "tpl_floral",
+      "templateName": "Floral Romance",
+      "eventType": "Fotiha",
+      "groomName": "Javohir",
+      "brideName": "Aziza",
+      "eventDate": "2026-10-04",
+      "eventTime": "17:00",
+      "venueName": "Sahovat",
+      "venueAddress": "Samarqand shahri",
+      "settings": {
+        "countdown": true,
+        "rsvp": true,
+        "map": true,
+        "gallery": true,
+        "music": true
+      },
+      "price": 179000,
+      "status": "PROCESSING",
+      "paymentStatus": "PAID",
+      "createdAt": "2026-08-10T12:00:00.000Z"
+    },
+    {
+      "id": "MIV-260809-003",
+      "secureToken": "demo-umar",
+      "customerName": "Umar Rahimov",
+      "phone": "+998 99 777 44 33",
+      "templateId": "tpl_minimal",
+      "templateName": "Minimal White",
+      "eventType": "Nikoh",
+      "groomName": "Umar",
+      "brideName": "Mohira",
+      "eventDate": "2026-08-30",
+      "eventTime": "12:00",
+      "venueName": "Hilol masjidi",
+      "venueAddress": "Toshkent shahri",
+      "settings": {
+        "countdown": true,
+        "rsvp": false,
+        "map": true,
+        "gallery": false,
+        "music": false
+      },
+      "price": 149000,
+      "status": "IN_REVIEW",
+      "paymentStatus": "PENDING",
+      "createdAt": "2026-08-09T08:10:00.000Z"
+    }
+  ],
+  "templates": [
+    {
+      "id": "55350bf1-a584-421c-aa38-a51ca03caad2",
+      "name": "Solima",
+      "slug": "srety",
+      "category": "To‘y",
+      "style": "Luxury",
+      "price": 226000,
+      "image": "https://i.pinimg.com/originals/bd/96/3f/bd963fd6aca5a5c88c4cb7478a34e377.jpg",
+      "description": "O'z toyingni o'zing qurfghjk",
+      "features": [
+        "Animatsiya",
+        "Musiqa",
+        "Galereya",
+        "Xarita",
+        "RSVP",
+        "Sanoq"
+      ],
+      "rendererKey": "classic",
+      "configuration": {
+        "fields": [
+          {
+            "key": "groomName",
+            "label": "Kuyov ismi",
+            "type": "text",
+            "required": true
+          },
+          {
+            "key": "brideName",
+            "label": "Kelin ismi",
+            "type": "text",
+            "required": true
+          },
+          {
+            "key": "eventDate",
+            "label": "Sana",
+            "type": "date",
+            "required": true
+          },
+          {
+            "key": "eventTime",
+            "label": "Vaqt",
+            "type": "time",
+            "required": true
+          },
+          {
+            "key": "venueName",
+            "label": "Manzil",
+            "type": "text",
+            "required": true
+          },
+          {
+            "key": "message",
+            "label": "Taklifnoma matni",
+            "type": "textarea"
+          }
+        ],
+        "sections": [
+          "hero",
+          "event",
+          "gallery",
+          "rsvp",
+          "share"
+        ],
+        "maxImages": 7,
+        "features": {
+          "gallery": true,
+          "music": true,
+          "rsvp": true,
+          "map": true,
+          "countdown": true
+        }
+      },
+      "status": "ACTIVE",
+      "version": 7,
+      "createdAt": "2026-08-26T12:58:24.321Z"
+    },
+    {
+      "id": "tpl_luxury",
+      "slug": "luxury-gold",
+      "name": "Luxury Gold",
+      "category": "To‘y",
+      "style": "Gold",
+      "price": 189000,
+      "popular": true,
+      "image": "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=85",
+      "description": "Oltin detallar, nafis tipografika va tantanavor animatsiyalarga ega premium dizayn.",
+      "features": [
+        "Animatsiya",
+        "Musiqa",
+        "Galereya",
+        "Xarita",
+        "RSVP",
+        "Sanoq"
+      ],
+      "status": "ACTIVE",
+      "version": 3,
+      "createdAt": "2026-08-11T11:44:46.556Z"
+    },
+    {
+      "id": "tpl_royal",
+      "slug": "royal-wedding",
+      "name": "Royal Wedding",
+      "category": "To‘y",
+      "style": "Luxury",
+      "price": 229000,
+      "image": "https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=1200&q=85",
+      "description": "Qirollik kayfiyatidagi chuqur ranglar va klassik bezaklar.",
+      "features": [
+        "Animatsiya",
+        "Musiqa",
+        "Galereya",
+        "RSVP"
+      ],
+      "status": "ACTIVE",
+      "version": 1,
+      "createdAt": "2026-08-11T11:44:46.556Z"
+    },
+    {
+      "id": "tpl_minimal",
+      "slug": "minimal-white",
+      "name": "Minimal White",
+      "category": "Nikoh",
+      "style": "Minimal",
+      "price": 149000,
+      "image": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85",
+      "description": "Sokin oq ranglar va zamonaviy, toza kompozitsiya.",
+      "features": [
+        "Musiqa",
+        "Xarita",
+        "RSVP",
+        "Sanoq"
+      ],
+      "status": "ACTIVE",
+      "version": 1,
+      "createdAt": "2026-08-11T11:44:46.556Z"
+    },
+    {
+      "id": "tpl_floral",
+      "slug": "floral-romance",
+      "name": "Floral Romance",
+      "category": "Fotiha",
+      "style": "Floral",
+      "price": 179000,
+      "image": "https://images.unsplash.com/photo-1507501336603-6e31db2be093?auto=format&fit=crop&w=1200&q=85",
+      "description": "Nozik gullar va romantik pastel ranglar uyg‘unligi.",
+      "features": [
+        "Animatsiya",
+        "Galereya",
+        "Musiqa",
+        "Sanoq"
+      ],
+      "status": "ACTIVE",
+      "version": 1,
+      "createdAt": "2026-08-11T11:44:46.556Z"
+    },
+    {
+      "id": "tpl_uzbek",
+      "slug": "traditional-uzbek",
+      "name": "Traditional Uzbek",
+      "category": "To‘y",
+      "style": "Traditional",
+      "price": 199000,
+      "image": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=85",
+      "description": "Milliy naqshlarimiz zamonaviy premium uslubda talqin qilingan.",
+      "features": [
+        "Animatsiya",
+        "Musiqa",
+        "Xarita",
+        "RSVP"
+      ],
+      "status": "ACTIVE",
+      "version": 1,
+      "createdAt": "2026-08-11T11:44:46.556Z"
+    },
+    {
+      "id": "tpl_islamic",
+      "slug": "islamic-elegance",
+      "name": "Islamic Elegance",
+      "category": "Nikoh",
+      "style": "Islamic",
+      "price": 169000,
+      "image": "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1200&q=85",
+      "description": "Nafis islomiy geometrik naqshlar va vazmin ranglar.",
+      "features": [
+        "Musiqa",
+        "Xarita",
+        "RSVP",
+        "Sanoq"
+      ],
+      "status": "ACTIVE",
+      "version": 1,
+      "createdAt": "2026-08-11T11:44:46.556Z"
+    }
+  ],
+  "rsvps": [
+    {
+      "slug": "sherzod-madina",
+      "guestName": "Said",
+      "attendance": "YES",
+      "message": "",
+      "id": "5990f6f3-f7e0-49a6-8dd6-c07e26317ed2",
+      "createdAt": "2026-08-13T08:09:01.731Z"
+    },
+    {
+      "slug": "sherzod-madina",
+      "guestName": "Salim",
+      "attendance": "YES",
+      "message": "",
+      "id": "444ced05-e836-42bd-b321-a7251b9b5ffd",
+      "createdAt": "2026-08-12T10:13:47.778Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "87b39d12-b92c-4b9e-be87-07df65e8f7d6",
+      "transactionId": "MAN-1788110878940",
+      "orderId": "MIV-260830-023",
+      "amount": 189000,
+      "provider": "MANUAL",
+      "status": "PAID",
+      "createdAt": "2026-08-30T17:27:58.940Z",
+      "paidAt": "2026-08-30T17:27:58.940Z"
+    },
+    {
+      "id": "5fa3241f-55dd-4d74-9867-ba64f381d9df",
+      "transactionId": "MOCK-acd85634-bdd4-4bb1-a794-9cd86295b612",
+      "orderId": "MIV-260829-013",
+      "amount": 189000,
+      "provider": "MOCK",
+      "status": "PAID",
+      "idempotencyKey": "acd85634-bdd4-4bb1-a794-9cd86295b612",
+      "createdAt": "2026-08-29T16:47:47.006Z",
+      "paidAt": "2026-08-29T16:47:47.006Z"
+    },
+    {
+      "id": "55d614c9-51c2-47cd-8914-f70b6998d413",
+      "transactionId": "MOCK-150b03cf-e79f-4955-9dfd-bd66e29387ca",
+      "orderId": "MIV-260829-012",
+      "amount": 189000,
+      "provider": "MOCK",
+      "status": "PAID",
+      "idempotencyKey": "150b03cf-e79f-4955-9dfd-bd66e29387ca",
+      "createdAt": "2026-08-29T16:45:01.127Z",
+      "paidAt": "2026-08-29T16:45:01.127Z"
+    },
+    {
+      "id": "e8f431cc-a8ad-4583-a987-77d9616e0f43",
+      "transactionId": "MOCK-f65bee78-ed32-4f8e-b09d-c7d4d0c564f9",
+      "orderId": "MIV-260829-011",
+      "amount": 189000,
+      "provider": "MOCK",
+      "status": "PAID",
+      "idempotencyKey": "f65bee78-ed32-4f8e-b09d-c7d4d0c564f9",
+      "createdAt": "2026-08-29T12:14:36.473Z",
+      "paidAt": "2026-08-29T12:14:36.473Z"
+    },
+    {
+      "id": "1b896b78-c7b8-4a3f-a92f-eade97e23bd2",
+      "transactionId": "MOCK-268facc1-acab-40bd-baf8-c437a86152b3",
+      "orderId": "MIV-260826-010",
+      "amount": 189000,
+      "provider": "MOCK",
+      "status": "PAID",
+      "idempotencyKey": "268facc1-acab-40bd-baf8-c437a86152b3",
+      "createdAt": "2026-08-26T11:11:59.484Z",
+      "paidAt": "2026-08-26T11:11:59.484Z"
+    },
+    {
+      "id": "d664046b-93bf-4b3f-9cb2-e84c523bae86",
+      "transactionId": "MOCK-41d6aeef-495e-451a-96df-eb264a413f34",
+      "orderId": "MIV-260824-009",
+      "amount": 169000,
+      "provider": "MOCK",
+      "status": "PAID",
+      "idempotencyKey": "41d6aeef-495e-451a-96df-eb264a413f34",
+      "createdAt": "2026-08-24T09:42:50.399Z",
+      "paidAt": "2026-08-24T09:42:50.399Z"
+    },
+    {
+      "id": "a7f045f3-9beb-41d8-8c6c-a18b5519a7f6",
+      "transactionId": "MOCK-89aa7f0e-72c7-4b0d-b7b5-3981e8e985d2",
+      "orderId": "MIV-260820-008",
+      "amount": 189000,
+      "provider": "MOCK",
+      "status": "PAID",
+      "idempotencyKey": "89aa7f0e-72c7-4b0d-b7b5-3981e8e985d2",
+      "createdAt": "2026-08-20T12:59:39.007Z",
+      "paidAt": "2026-08-20T12:59:39.007Z"
+    },
+    {
+      "id": "ea3d314f-2e6b-47ef-bb5e-2e5cac1cff52",
+      "transactionId": "MOCK-84f6bc3a-a7f8-4e7d-88f1-000a46438202",
+      "orderId": "MIV-260820-007",
+      "amount": 189000,
+      "provider": "MOCK",
+      "status": "PAID",
+      "idempotencyKey": "84f6bc3a-a7f8-4e7d-88f1-000a46438202",
+      "createdAt": "2026-08-20T11:26:01.174Z",
+      "paidAt": "2026-08-20T11:26:01.174Z"
+    },
+    {
+      "id": "5ad17f99-7f49-4054-81be-d47939cd455c",
+      "transactionId": "MOCK-7a75b7e4-fcd3-44f0-9f8e-9747b76223aa",
+      "orderId": "MIV-260820-007",
+      "amount": 189000,
+      "provider": "MOCK",
+      "status": "PAID",
+      "idempotencyKey": "7a75b7e4-fcd3-44f0-9f8e-9747b76223aa",
+      "createdAt": "2026-08-20T11:25:59.790Z",
+      "paidAt": "2026-08-20T11:25:59.790Z"
+    },
+    {
+      "id": "ce3f3e6e-a1b9-4ef0-af35-0efd17443a84",
+      "transactionId": "MAN-1787219162653",
+      "orderId": "MIV-260820-006",
+      "amount": 189000,
+      "provider": "MANUAL",
+      "status": "PAID",
+      "createdAt": "2026-08-20T09:46:02.653Z",
+      "paidAt": "2026-08-20T09:46:02.653Z"
+    },
+    {
+      "id": "9a030ac3-b2bb-4165-b53a-88cc12591abd",
+      "transactionId": "MAN-1786821185185",
+      "orderId": "MIV-260812-004",
+      "amount": 229000,
+      "provider": "MANUAL",
+      "status": "PAID",
+      "createdAt": "2026-08-15T19:13:05.185Z",
+      "paidAt": "2026-08-15T19:13:05.185Z"
+    },
+    {
+      "id": "b687ef4a-10fc-454c-9948-235954c34725",
+      "transactionId": "MAN-1786821090379",
+      "orderId": "MIV-260813-005",
+      "amount": 189000,
+      "provider": "MANUAL",
+      "status": "PAID",
+      "createdAt": "2026-08-15T19:11:30.379Z",
+      "paidAt": "2026-08-15T19:11:30.379Z"
+    }
+  ],
+  "media": [],
+  "notifications": [
+    {
+      "id": "e8fb1de6-65a1-4ce7-b19d-8095cc074dd1",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260905-045 — Dilshod",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-09-05T09:44:23.150Z"
+    },
+    {
+      "id": "a2756b52-78c0-45a5-bc8b-6b4922b138fa",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260831-044 — SWERTYUI",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-31T16:53:55.983Z"
+    },
+    {
+      "id": "2b4ab8e6-9076-4125-9ea4-7116a32bfad1",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260831-043 — SWEFR",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-31T16:36:14.802Z"
+    },
+    {
+      "id": "71645fd8-3329-4940-9b23-346dade02027",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260831-042 — sdfgh",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-31T16:17:29.302Z"
+    },
+    {
+      "id": "bd8d3212-6126-4552-9834-f24e5e5a25c0",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260831-041 — qwwwwwww",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-31T16:12:02.632Z"
+    },
+    {
+      "id": "801c9e01-a6ed-4946-8a59-8e6ca2710762",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260831-040 — sdfs",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-31T15:57:27.716Z"
+    },
+    {
+      "id": "757989c3-1570-4716-8eb2-caac920d882b",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260831-039 — qwe",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-31T15:42:21.235Z"
+    },
+    {
+      "id": "50820021-a842-47ec-809c-56f4ea0e3f06",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260831-038 — ew",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-31T07:47:18.246Z"
+    },
+    {
+      "id": "88021b0f-1321-411d-ac92-5d2a0ca118b7",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260831-037 — dghdfghd",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-31T07:40:01.016Z"
+    },
+    {
+      "id": "6653aad8-6c86-43fa-9eb1-6c79fc028c9e",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260831-036 — asdd",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T19:03:58.850Z"
+    },
+    {
+      "id": "beb95dc2-fc33-4bab-996a-eb4e53222cc4",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260830-035 — wq",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T18:58:47.455Z"
+    },
+    {
+      "id": "12092bd0-7365-4a33-a094-4ff48d340d31",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260830-034 — ads",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T18:55:15.547Z"
+    },
+    {
+      "id": "15a4dd33-85a4-482f-a710-8b612d36861e",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260830-033 — ads",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T18:45:11.467Z"
+    },
+    {
+      "id": "eab1f1e5-f20f-4b8d-b93f-2b66ad3900e1",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260830-032 — ads",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T18:27:05.829Z"
+    },
+    {
+      "id": "bcac367b-f82d-4503-87ce-16c83ddd558d",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260830-031 — dsaaaaaaaaaa",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T18:22:34.000Z"
+    },
+    {
+      "id": "06dbe2a6-9b14-40d5-851f-f0ab403027fe",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260830-030 — sadd",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T18:16:20.898Z"
+    },
+    {
+      "id": "ada2b357-9eb6-40cc-affb-2da2433fd516",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260830-029 — sadsads",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T18:13:06.580Z"
+    },
+    {
+      "id": "8d7230b0-3ff1-4855-a55c-4532a420cb32",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260830-028 — sALI",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T18:10:13.767Z"
+    },
+    {
+      "id": "fce6d804-1860-4b92-8ff8-64f064960e24",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260830-027 — asdf",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T18:03:40.549Z"
+    },
+    {
+      "id": "64254074-6ec0-4788-96d2-73af113ebf2e",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260830-026 — Dilshod",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T18:00:02.531Z"
+    },
+    {
+      "id": "2b77599f-4f9a-4251-ab4d-fa04ef6862f3",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260830-025 — dilshod",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T17:46:55.703Z"
+    },
+    {
+      "id": "c956f9cc-dafb-4cd7-af4e-54c585d4771d",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260830-024 — Sal",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T17:28:55.486Z"
+    },
+    {
+      "id": "8c37bae1-a504-4f00-9936-4cdb25d44358",
+      "title": "Buyurtma holati yangilandi",
+      "body": "MIV-260830-023: IN_REVIEW",
+      "recipient": "+998938005710",
+      "read": false,
+      "createdAt": "2026-08-30T17:28:02.171Z"
+    },
+    {
+      "id": "37580935-52e5-4fb9-bbf1-d95c4ff322e9",
+      "title": "Buyurtma holati yangilandi",
+      "body": "MIV-260830-023: IN_REVIEW",
+      "recipient": "+998938005710",
+      "read": false,
+      "createdAt": "2026-08-30T17:27:55.647Z"
+    },
+    {
+      "id": "5634ce87-20be-4fd5-bbbb-151595177d77",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260830-023 — Dilshod",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T17:20:02.594Z"
+    },
+    {
+      "id": "1ddba3a8-20e8-402f-b5bf-3800a4c37eba",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260830-022 — Sali",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T17:01:07.398Z"
+    },
+    {
+      "id": "3a02178f-93c9-47d0-a37e-1e455d943f23",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260830-021 — Zoxit",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T16:54:35.509Z"
+    },
+    {
+      "id": "52b286b8-e66c-4ddf-aec2-84b101368a3e",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260830-020 — Sali",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T16:08:48.316Z"
+    },
+    {
+      "id": "c1bc36e8-ec21-4adb-bc7b-68984f28cbcd",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260830-019 — Dilshod",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T14:56:12.159Z"
+    },
+    {
+      "id": "a3fa53eb-19d8-4840-9ac1-d166f0bc952f",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260830-018 — Dilshod",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T14:12:21.367Z"
+    },
+    {
+      "id": "170a7004-7cfd-4e01-80d5-a6b25a3cf069",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260830-017 — Salim",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-30T13:28:09.472Z"
+    },
+    {
+      "id": "e0c1eb3d-9296-4cde-996e-a9b3d99de7cf",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260829-016 — werthj",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-29T17:09:09.424Z"
+    },
+    {
+      "id": "0445a87a-ec37-4811-a518-6dc90e135895",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260829-015 — werthj",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-29T17:09:09.257Z"
+    },
+    {
+      "id": "5efe6140-5c80-4d54-b3e6-3739697cb0d9",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260829-014 — Dilshod Anvarov",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-29T16:57:08.698Z"
+    },
+    {
+      "id": "9f67e3da-1218-4ced-bdc7-a3729f207adf",
+      "title": "Yangi savol",
+      "body": "Ali: Salim kim\n",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-20T17:53:56.544Z"
+    },
+    {
+      "id": "b3f5cb64-ddbf-4bd2-8f0b-c6070a39ca60",
+      "title": "Yangi aloqa xabari",
+      "body": "Test mijoz: +998901112233",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-20T17:34:09.128Z"
+    },
+    {
+      "id": "be9f6d45-0788-4c69-97a3-f4437e57c383",
+      "title": "Yangi aloqa xabari",
+      "body": "Salim : +998938005710",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-20T11:29:16.011Z"
+    },
+    {
+      "id": "f53a83c1-a7b9-496e-a31c-639e3975a8b3",
+      "title": "Buyurtma holati yangilandi",
+      "body": "MIV-260820-006: READY",
+      "recipient": "+9989900000000",
+      "read": false,
+      "createdAt": "2026-08-20T09:46:04.326Z"
+    },
+    {
+      "id": "cdb859ab-abbc-45e7-8fbe-ff2d33bdc05e",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260820-006 — Aliyev Vali ",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-20T09:44:59.628Z"
+    },
+    {
+      "id": "8d0b492a-065f-4d54-a73b-19aed71977c9",
+      "title": "Buyurtma holati yangilandi",
+      "body": "MIV-260812-004: READY",
+      "recipient": "+998938005710",
+      "read": false,
+      "createdAt": "2026-08-15T19:13:34.625Z"
+    },
+    {
+      "id": "f33efcd3-0ba6-4784-b102-6083a6726465",
+      "title": "Buyurtma holati yangilandi",
+      "body": "MIV-260813-005: READY",
+      "recipient": "+998999999999",
+      "read": false,
+      "createdAt": "2026-08-15T19:11:38.956Z"
+    },
+    {
+      "id": "f9f49a6a-887c-4035-a929-9c707b9ee339",
+      "title": "Buyurtma holati yangilandi",
+      "body": "MIV-260813-005: READY",
+      "recipient": "+998999999999",
+      "read": false,
+      "createdAt": "2026-08-15T19:11:35.747Z"
+    },
+    {
+      "id": "2e10c13c-2dbc-4ba7-a563-d2b370ffb101",
+      "title": "Buyurtma holati yangilandi",
+      "body": "MIV-260813-005: IN_REVIEW",
+      "recipient": "+998999999999",
+      "read": false,
+      "createdAt": "2026-08-15T19:11:34.764Z"
+    },
+    {
+      "id": "34270cb8-9469-434c-b7c6-9d8f783d550a",
+      "title": "Buyurtma holati yangilandi",
+      "body": "MIV-260813-005: IN_REVIEW",
+      "recipient": "+998999999999",
+      "read": false,
+      "createdAt": "2026-08-15T19:11:23.474Z"
+    },
+    {
+      "id": "d2f119fc-393c-4889-916d-13f188844e04",
+      "title": "Buyurtma holati yangilandi",
+      "body": "MIV-260813-005: IN_REVIEW",
+      "recipient": "+998999999999",
+      "read": false,
+      "createdAt": "2026-08-15T19:11:21.480Z"
+    },
+    {
+      "id": "e6188952-04bb-409e-9955-839ebaf59301",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260813-005 — Said",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-13T08:07:28.381Z"
+    },
+    {
+      "id": "f8ba84ae-24cf-4dfd-9c25-b058cd0e0595",
+      "title": "Yangi buyurtma",
+      "body": "MIV-260812-004 — Ali valiyev",
+      "recipient": "ADMIN",
+      "read": false,
+      "createdAt": "2026-08-12T10:06:37.130Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "4547add2-8788-4987-a6ad-ea6fa2c373db",
+      "name": "Test mijoz",
+      "phone": "+998901112233",
+      "message": "Admin panel xabarlar testi",
+      "status": "READ",
+      "createdAt": "2026-08-20T17:34:09.126Z"
+    },
+    {
+      "id": "46babb4f-7350-4798-b161-b406c6804819",
+      "name": "Salim ",
+      "phone": "+998938005710",
+      "message": "Salom bu pulllimi",
+      "status": "READ",
+      "createdAt": "2026-08-20T11:29:16.007Z"
+    }
+  ],
+  "settings": {
+    "platformName": "Vimora",
+    "adminEmail": "vimora.uz@gmail.com",
+    "telegramNotifications": true,
+    "emailNotifications": true,
+    "supportPhone": "+998 938005710",
+    "telegramUsername": "@vimora_uz"
+  },
+  "faqQuestions": [
+    {
+      "id": "2cf9bf47-2675-4ed1-b9d6-75d1a1aa81e6",
+      "name": "Ali",
+      "phone": "_----------",
+      "question": "Salim kim\n",
+      "status": "READ",
+      "createdAt": "2026-08-20T17:53:56.542Z"
+    }
+  ]
+}

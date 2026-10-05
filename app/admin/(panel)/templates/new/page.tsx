@@ -1,0 +1,1 @@
+import { AdminPageHeader } from "@/components/admin/page-header";import { TemplateForm } from "../template-form";export default function NewTemplate(){return <><AdminPageHeader title="Yangi dizayn" description="Yangi taklifnoma shabloni qo‘shish."/><TemplateForm/></>}

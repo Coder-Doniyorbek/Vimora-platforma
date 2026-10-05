@@ -1,0 +1,3 @@
+import type { Metadata } from "next";import { Suspense } from "react";import { getI18n } from "@/lib/i18n-server";import { TrackOrder } from "./track-order";
+export async function generateMetadata():Promise<Metadata>{const {t}=await getI18n();return {title:t.trackPage.eyebrow}}
+export default async function Page(){const {t}=await getI18n();return <><section className="page-head"><div className="container"><span className="eyebrow">{t.trackPage.eyebrow}</span><h1>{t.trackPage.title}</h1><p>{t.trackPage.sub}</p></div></section><Suspense fallback={<div className="section-sm"><div className="container empty">{t.trackPage.loading}</div></div>}><TrackOrder t={t.track}/></Suspense></>}

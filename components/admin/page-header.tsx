@@ -1,0 +1,1 @@
+export function AdminPageHeader({title,description,action}:{title:string;description:string;action?:React.ReactNode}){return <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",gap:20}}><div><h1 className="admin-title">{title}</h1><p className="admin-subtitle">{description}</p></div>{action}</div>}

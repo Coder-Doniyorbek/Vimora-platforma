@@ -1,0 +1,2 @@
+import { NextResponse } from "next/server";import { getOrders } from "@/lib/store";
+export async function GET(req:Request){const url=new URL(req.url);const id=url.searchParams.get("id")?.trim();const phone=url.searchParams.get("phone")?.replace(/\D/g,"");const token=url.searchParams.get("token");const order=getOrders().find(o=>o.id===id&&(token===o.secureToken||(phone&&o.phone.replace(/\D/g,"").endsWith(phone))));if(!order)return NextResponse.json({message:"Buyurtma topilmadi yoki ma’lumotlar mos emas"},{status:404});return NextResponse.json({order})}

@@ -1,0 +1,311 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  SUPER_ADMIN
+  ADMIN
+  MANAGER
+}
+
+enum RecordStatus {
+  ACTIVE
+  INACTIVE
+}
+
+enum OrderStatus {
+  PENDING
+  PAYMENT_PENDING
+  PAID
+  IN_REVIEW
+  PROCESSING
+  READY
+  DELIVERED
+  CANCELLED
+}
+
+enum PaymentStatus {
+  PENDING
+  PAYMENT_REVIEW
+  PAID
+  FAILED
+  REJECTED
+  REFUNDED
+}
+
+enum PaymentProvider {
+  CLICK
+  PAYME
+  UZUM
+  MANUAL
+}
+
+enum Attendance {
+  YES
+  NO
+  MAYBE
+}
+
+enum NotificationChannel {
+  WEBSITE
+  EMAIL
+  TELEGRAM
+}
+
+enum OrderKind {
+  TEMPLATE
+  CUSTOM_DESIGN
+}
+
+enum CustomDesignStatus {
+  NEW
+  UNDER_REVIEW
+  NEEDS_CLARIFICATION
+  QUOTED
+  ACCEPTED
+  IN_PROGRESS
+  PREVIEW_READY
+  REVISION_REQUESTED
+  APPROVED
+  COMPLETED
+  CANCELLED
+}
+
+model User {
+  id              String         @id @default(cuid())
+  name            String
+  email           String         @unique
+  passwordHash    String
+  role            Role           @default(MANAGER)
+  status          RecordStatus   @default(ACTIVE)
+  auditLogs       AuditLog[]
+  paymentReviews  Payment[]      @relation("PaymentReviewer")
+  paymentAudits   PaymentAudit[]
+  createdAt       DateTime       @default(now())
+  updatedAt       DateTime       @updatedAt
+}
+
+model Customer {
+  id        String   @id @default(cuid())
+  name      String
+  phone     String   @unique
+  telegram  String?
+  blockedAt DateTime?
+  orders    Order[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  @@index([phone])
+}
+
+model TemplateCategory {
+  id        String     @id @default(cuid())
+  name      String
+  slug      String     @unique
+  templates Template[]
+  createdAt DateTime   @default(now())
+}
+
+model Template {
+  id          String            @id @default(cuid())
+  name        String
+  slug        String            @unique
+  description String
+  price       Decimal           @db.Decimal(12, 2)
+  previewUrl  String
+  coverUrl    String
+  style       String
+  status      RecordStatus      @default(ACTIVE)
+  categoryId  String
+  category    TemplateCategory  @relation(fields: [categoryId], references: [id])
+  versions    TemplateVersion[]
+  orders      Order[]
+  createdAt   DateTime          @default(now())
+  updatedAt   DateTime          @updatedAt
+}
+
+model TemplateVersion {
+  id         String       @id @default(cuid())
+  templateId String
+  template   Template     @relation(fields: [templateId], references: [id])
+  version    Int
+  schema     Json
+  markup     String
+  invitations Invitation[]
+  createdAt  DateTime     @default(now())
+  @@unique([templateId, version])
+}
+
+model Order {
+  id              String          @id @default(cuid())
+  orderNumber     String          @unique
+  secureToken     String          @unique
+  customerId      String
+  customer        Customer        @relation(fields: [customerId], references: [id])
+  templateId      String
+  template        Template        @relation(fields: [templateId], references: [id])
+  eventType       String
+  eventData       Json
+  settings        Json
+  subtotal        Decimal         @db.Decimal(12, 2)
+  total           Decimal         @db.Decimal(12, 2)
+  status          OrderStatus     @default(PENDING)
+  paymentStatus   PaymentStatus   @default(PENDING)
+  payments        Payment[]
+  media           Media[]
+  invitation      Invitation?
+  timeline        OrderTimeline[]
+  deletedAt       DateTime?
+  createdAt       DateTime        @default(now())
+  updatedAt       DateTime        @updatedAt
+  kind            OrderKind       @default(TEMPLATE)
+  @@index([orderNumber])
+  @@index([status])
+  @@index([createdAt])
+}
+
+model CustomDesignRequest {
+  id           String              @id @default(cuid())
+  name         String
+  phone        String
+  telegram     String?
+  email        String?
+  groomName    String?
+  brideName    String?
+  eventDate    String?
+  eventTime    String?
+  venue        String?
+  eventType    String
+  style        String
+  colors       String?
+  requirements String
+  status       CustomDesignStatus  @default(NEW)
+  quote        Decimal?            @db.Decimal(12,2)
+  adminNote    String?
+  media        Media[]
+  createdAt    DateTime            @default(now())
+  updatedAt    DateTime            @updatedAt
+}
+
+model OrderTimeline {
+  id        String   @id @default(cuid())
+  orderId   String
+  order     Order    @relation(fields: [orderId], references: [id])
+  status    String
+  note      String?
+  createdAt DateTime @default(now())
+}
+
+model Invitation {
+  id                String          @id @default(cuid())
+  slug              String          @unique
+  orderId           String          @unique
+  order             Order           @relation(fields: [orderId], references: [id])
+  templateVersionId String
+  templateVersion   TemplateVersion @relation(fields: [templateVersionId], references: [id])
+  snapshot          Json
+  published         Boolean         @default(false)
+  publishedAt       DateTime?
+  rsvps             RsvpResponse[]
+  createdAt         DateTime        @default(now())
+  updatedAt         DateTime        @updatedAt
+  @@index([slug])
+}
+
+model Payment {
+  id                  String          @id @default(cuid())
+  transactionId       String?         @unique
+  orderId             String
+  order               Order           @relation(fields: [orderId], references: [id])
+  amount              Decimal         @db.Decimal(12, 2)
+  provider            PaymentProvider
+  status              PaymentStatus   @default(PENDING)
+  providerData        Json?
+  
+  // Manual payment fields
+  receiptUrl          String?
+  receiptOriginalName String?
+  receiptMimeType     String?
+  receiptSize         Int?
+  submittedAt         DateTime?
+  reviewedAt          DateTime?
+  reviewedBy          String?
+  reviewer            User?           @relation("PaymentReviewer", fields: [reviewedBy], references: [id])
+  rejectionReason     String?
+  telegramMessageId   String?
+  
+  paidAt              DateTime?
+  createdAt           DateTime        @default(now())
+  updatedAt           DateTime        @updatedAt
+  
+  audits              PaymentAudit[]
+  
+  @@index([orderId])
+  @@index([status])
+  @@index([submittedAt])
+}
+
+model PaymentAudit {
+  id        String   @id @default(cuid())
+  paymentId String
+  payment   Payment  @relation(fields: [paymentId], references: [id], onDelete: Cascade)
+  action    String
+  adminId   String?
+  admin     User?    @relation(fields: [adminId], references: [id], onDelete: SetNull)
+  metadata  Json?
+  createdAt DateTime @default(now())
+  
+  @@index([paymentId])
+  @@index([createdAt])
+}
+
+model Media {
+  id              String               @id @default(cuid())
+  orderId         String?
+  order           Order?               @relation(fields: [orderId], references: [id])
+  customRequestId String?
+  customRequest   CustomDesignRequest? @relation(fields: [customRequestId], references: [id])
+  kind            String
+  url             String
+  mimeType        String
+  size            Int
+  createdAt       DateTime             @default(now())
+}
+
+model RsvpResponse {
+  id           String     @id @default(cuid())
+  invitationId String
+  invitation   Invitation @relation(fields: [invitationId], references: [id])
+  guestName    String
+  attendance   Attendance
+  guestsCount  Int        @default(1)
+  message      String?
+  createdAt    DateTime   @default(now())
+}
+
+model Notification {
+  id        String              @id @default(cuid())
+  recipient String
+  channel   NotificationChannel
+  title     String
+  body      String
+  readAt    DateTime?
+  createdAt DateTime            @default(now())
+}
+
+model AuditLog {
+  id         String   @id @default(cuid())
+  userId     String?
+  user       User?    @relation(fields: [userId], references: [id])
+  action     String
+  entityType String
+  entityId   String?
+  metadata   Json?
+  ipAddress  String?
+  createdAt  DateTime @default(now())
+  @@index([createdAt])
+}

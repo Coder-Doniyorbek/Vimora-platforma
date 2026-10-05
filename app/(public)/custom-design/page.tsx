@@ -1,0 +1,2 @@
+import {CustomDesignForm} from "./custom-design-form";
+export default function Page(){return <><section className="page-head"><div className="container"><span className="eyebrow">Individual yechim</span><h1>Maxsus dizayn buyurtma qilish</h1><p>Tadbir va dizayn talablaringizni yuboring. Admin jamoasi requestni ko‘rib chiqib, narx va muddatni taklif qiladi.</p></div></section><CustomDesignForm/></>}

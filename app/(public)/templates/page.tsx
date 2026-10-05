@@ -1,0 +1,3 @@
+import type { Metadata } from "next";import { getTemplates } from "@/lib/store";import { getI18n } from "@/lib/i18n-server";import { TemplateCatalog } from "./template-catalog";
+export async function generateMetadata():Promise<Metadata>{const {t}=await getI18n();return {title:t.catalog.title,description:t.catalog.sub}}
+export const dynamic="force-dynamic";export default async function TemplatesPage(){const {t}=await getI18n();return <><section className="page-head"><div className="container"><span className="eyebrow">{t.catalog.eyebrow}</span><h1>{t.catalog.title}</h1><p>{t.catalog.sub}</p></div></section><TemplateCatalog templates={getTemplates(true)} catalog={t.catalog} card={t.card} terms={t.terms}/></>}

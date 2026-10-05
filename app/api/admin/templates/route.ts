@@ -1,0 +1,8 @@
+import { NextResponse } from "next/server";
+import { z } from "zod";
+import { getSession } from "@/lib/auth";
+import { addTemplate,getTemplates } from "@/lib/store";
+
+const field=z.object({key:z.string().regex(/^[a-zA-Z][a-zA-Z0-9]*$/),label:z.string().min(1),type:z.enum(["text","textarea","date","time","url","boolean"]),required:z.boolean().optional()});const schema=z.object({name:z.string().min(2),slug:z.string().min(2).regex(/^[a-z0-9-]+$/),category:z.string().min(2),style:z.string().min(2),price:z.coerce.number().positive(),image:z.string().url(),description:z.string().min(10),features:z.array(z.string()).min(1),rendererKey:z.enum(["classic","floral","minimal"]).optional(),configuration:z.object({fields:z.array(field),sections:z.array(z.string()),maxImages:z.number().int().min(0).max(30),features:z.object({gallery:z.boolean(),music:z.boolean(),rsvp:z.boolean(),map:z.boolean(),countdown:z.boolean()}),colors:z.array(z.string()).optional()}).optional()});
+export async function GET(){return NextResponse.json({templates:getTemplates()})}
+export async function POST(req:Request){if(!await getSession())return NextResponse.json({message:"Ruxsat yo‘q"},{status:401});try{const body=schema.parse(await req.json());if(getTemplates().some(t=>t.slug===body.slug))return NextResponse.json({message:"Bu slug band"},{status:409});const template=addTemplate({id:crypto.randomUUID(),...body,status:"ACTIVE",version:1,createdAt:new Date().toISOString()});return NextResponse.json({template},{status:201})}catch(error){return NextResponse.json({message:error instanceof z.ZodError?"Maydonlarni to‘liq kiriting":"Server xatosi"},{status:400})}}

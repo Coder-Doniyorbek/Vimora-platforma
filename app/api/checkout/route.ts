@@ -1,0 +1,2 @@
+import {NextResponse} from "next/server";import {z} from "zod";import {createCheckout} from "@/lib/order-service";
+const schema=z.object({templateSlug:z.string().min(1),customerName:z.string().min(2),phone:z.string().min(9)});export async function POST(req:Request){try{const b=schema.parse(await req.json());return NextResponse.json({order:createCheckout(b.templateSlug,b.customerName,b.phone)},{status:201})}catch{return NextResponse.json({message:"Checkout ma’lumotlari noto‘g‘ri"},{status:400})}}

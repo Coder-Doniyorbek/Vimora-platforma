@@ -1,0 +1,3 @@
+import type { Metadata } from "next";import { Suspense } from "react";import { getI18n } from "@/lib/i18n-server";import { OrderForm } from "./order-form";
+export async function generateMetadata():Promise<Metadata>{const {t}=await getI18n();return {title:t.orderPage.title,description:t.orderPage.sub}}
+export default async function OrderPage(){const {t}=await getI18n();return <><section className="page-head"><div className="container"><span className="eyebrow">{t.orderPage.eyebrow}</span><h1>{t.orderPage.title}</h1><p>{t.orderPage.sub}</p></div></section><Suspense fallback={<div className="section-sm"><div className="container empty">{t.orderPage.loading}</div></div>}><OrderForm t={t.order} terms={t.terms}/></Suspense></>}

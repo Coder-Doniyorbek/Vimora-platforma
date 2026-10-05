@@ -1,0 +1,1 @@
+import { AdminPageHeader } from "@/components/admin/page-header";import { getSettings } from "@/lib/store";import { SettingsForm } from "./settings-form";export const dynamic="force-dynamic";export default function Settings(){return <><AdminPageHeader title="Sozlamalar" description="Platforma va bildirishnoma sozlamalari."/><SettingsForm initial={getSettings()}/></>}

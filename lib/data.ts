@@ -1,0 +1,21 @@
+import type { VimoraOrder, Template } from "./types";
+
+export const categories = ["Barchasi", "To‘y", "Nikoh", "Fotiha", "Tug‘ilgan kun", "Yubiley", "Sunnat to‘yi", "Korporativ"];
+export const styles = ["Barchasi", "Minimal", "Luxury", "Classic", "Modern", "Traditional", "Islamic", "Floral", "Dark", "Gold"];
+
+export const templates: Template[] = [
+  { id:"tpl_luxury", slug:"luxury-gold", name:"Luxury Gold", category:"To‘y", style:"Gold", price:189000, popular:true, image:"https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=85", description:"Oltin detallar, nafis tipografika va tantanavor animatsiyalarga ega premium dizayn.", features:["Animatsiya","Musiqa","Galereya","Xarita","RSVP","Sanoq"] },
+  { id:"tpl_royal", slug:"royal-wedding", name:"Royal Wedding", category:"To‘y", style:"Luxury", price:229000, image:"https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=1200&q=85", description:"Qirollik kayfiyatidagi chuqur ranglar va klassik bezaklar.", features:["Animatsiya","Musiqa","Galereya","RSVP"] },
+  { id:"tpl_minimal", slug:"minimal-white", name:"Minimal White", category:"Nikoh", style:"Minimal", price:149000, image:"https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85", description:"Sokin oq ranglar va zamonaviy, toza kompozitsiya.", features:["Musiqa","Xarita","RSVP","Sanoq"] },
+  { id:"tpl_floral", slug:"floral-romance", name:"Floral Romance", category:"Fotiha", style:"Floral", price:179000, image:"https://images.unsplash.com/photo-1507501336603-6e31db2be093?auto=format&fit=crop&w=1200&q=85", description:"Nozik gullar va romantik pastel ranglar uyg‘unligi.", features:["Animatsiya","Galereya","Musiqa","Sanoq"] },
+  { id:"tpl_uzbek", slug:"traditional-uzbek", name:"Traditional Uzbek", category:"To‘y", style:"Traditional", price:199000, image:"https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=85", description:"Milliy naqshlarimiz zamonaviy premium uslubda talqin qilingan.", features:["Animatsiya","Musiqa","Xarita","RSVP"] },
+  { id:"tpl_islamic", slug:"islamic-elegance", name:"Islamic Elegance", category:"Nikoh", style:"Islamic", price:169000, image:"https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1200&q=85", description:"Nafis islomiy geometrik naqshlar va vazmin ranglar.", features:["Musiqa","Xarita","RSVP","Sanoq"] }
+];
+
+export const demoOrders: VimoraOrder[] = [
+  { id:"MIV-260811-001", secureToken:"demo-sherzod", customerName:"Sherzod Karimov", phone:"+998 90 123 45 67", telegram:"@sherzod", templateId:"tpl_luxury", templateName:"Luxury Gold", eventType:"To‘y", groomName:"Sherzod", brideName:"Madina", eventDate:"2026-09-25", eventTime:"18:00", venueName:"Versal to‘yxonasi", venueAddress:"Toshkent shahri, Yunusobod tumani", mapUrl:"https://maps.google.com", message:"Sizni aziz farzandlarimizning nikoh oqshomiga taklif qilamiz.", settings:{countdown:true,rsvp:true,map:true,gallery:true,music:true,guestMessage:true}, price:189000, status:"READY", paymentStatus:"PAID", invitationSlug:"sherzod-madina", createdAt:"2026-08-11T09:30:00.000Z" },
+  { id:"MIV-260810-002", secureToken:"demo-aziza", customerName:"Aziza Sobirova", phone:"+998 93 555 22 11", templateId:"tpl_floral", templateName:"Floral Romance", eventType:"Fotiha", groomName:"Javohir", brideName:"Aziza", eventDate:"2026-10-04", eventTime:"17:00", venueName:"Sahovat", venueAddress:"Samarqand shahri", settings:{countdown:true,rsvp:true,map:true,gallery:true,music:true}, price:179000, status:"PROCESSING", paymentStatus:"PAID", createdAt:"2026-08-10T12:00:00.000Z" },
+  { id:"MIV-260809-003", secureToken:"demo-umar", customerName:"Umar Rahimov", phone:"+998 99 777 44 33", templateId:"tpl_minimal", templateName:"Minimal White", eventType:"Nikoh", groomName:"Umar", brideName:"Mohira", eventDate:"2026-08-30", eventTime:"12:00", venueName:"Hilol masjidi", venueAddress:"Toshkent shahri", settings:{countdown:true,rsvp:false,map:true,gallery:false,music:false}, price:149000, status:"IN_REVIEW", paymentStatus:"PENDING", createdAt:"2026-08-09T08:10:00.000Z" }
+];
+
+export const formatPrice = (value:number) => new Intl.NumberFormat("uz-UZ").format(value) + " so‘m";

@@ -1,0 +1,1 @@
+import {NextResponse} from "next/server";import {getSession} from "@/lib/auth";import {getMessages} from "@/lib/store";export async function GET(){if(!await getSession())return NextResponse.json({message:"Ruxsat yo‘q"},{status:401});return NextResponse.json({messages:getMessages()})}

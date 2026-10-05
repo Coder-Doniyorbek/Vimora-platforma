@@ -1,0 +1,1 @@
+import { AdminPageHeader } from "@/components/admin/page-header";import { readDb } from "@/lib/store";import { MediaManager } from "./media-manager";export const dynamic="force-dynamic";export default function Media(){const media=readDb().media;return <><AdminPageHeader title="Media" description="Yuklangan suratlar, audio va video fayllari."/><MediaManager initial={media}/></>}
